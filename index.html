@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shukri Ahmed's LOL Store</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Arial', sans-serif;
+        background-color: #fefefe;
+        color: #333;
+    }
+
+    header {
+        background-color: #ff3d6b;
+        color: white;
+        padding: 25px 40px;
+        text-align: center;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 2.5em;
+        letter-spacing: 2px;
+    }
+
+    nav {
+        display: flex;
+        justify-content: center;
+        background-color: #ff5a82;
+        padding: 12px 0;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 18px;
+        font-weight: bold;
+        transition: color 0.3s;
+    }
+
+    nav a:hover {
+        color: #ffe6ed;
+    }
+
+    .hero {
+        background: url('https://images.unsplash.com/photo-1521334884684-d80222895322?crop=entropy&cs=tinysrgb&fit=max&w=1080&q=80') no-repeat center center/cover;
+        height: 400px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        text-shadow: 2px 2px 6px #000;
+        font-size: 2.8em;
+        font-weight: bold;
+        text-align: center;
+    }
+
+    .section-title {
+        text-align: center;
+        margin: 40px 0 20px;
+        font-size: 2em;
+        color: #ff3d6b;
+    }
+
+    .products {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+        padding: 0 40px 40px 40px;
+    }
+
+    .product-card {
+        background-color: white;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .product-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    .product-card img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+    }
+
+    .product-card h3 {
+        margin: 15px;
+        font-size: 1.2em;
+        color: #ff3d6b;
+    }
+
+    .product-card p {
+        margin: 0 15px 15px 15px;
+        color: #555;
+    }
+
+    .about, .contact {
+        max-width: 900px;
+        margin: 0 auto 40px;
+        padding: 0 20px;
+    }
+
+    .about p, .contact p {
+        line-height: 1.6;
+        font-size: 1.1em;
+    }
+
+    .footer {
+        background-color: #ff3d6b;
+        color: white;
+        text-align: center;
+        padding: 25px 0;
+        margin-top: 40px;
+    }
+
+    .button {
+        display: inline-block;
+        margin: 10px 15px;
+        padding: 10px 18px;
+        background-color: #ff5a82;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-weight: bold;
+        text-decoration: none;
+        transition: background-color 0.3s;
+    }
+
+    .button:hover {
+        background-color: #ff7aa3;
+    }
+
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Shukri Ahmed's LOL Store</h1>
+</header>
+
+<nav>
+    <a href="#products">Clothing</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    Fun, Fresh & Fabulous Clothes That Make You LOL
+</section>
+
+<h2 class="section-title" id="products">Our LOL Clothing</h2>
+<section class="products">
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1600185364027-7f44efcc5f3e?crop=entropy&cs=tinysrgb&fit=max&w=600&q=80" alt="Hoodie">
+        <h3>Epic LOL Hoodie</h3>
+        <p>$39.99 – Guaranteed to make your friends jealous.</p>
+        <a class="button" href="#">Add to Cart</a>
+    </div>
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1551854838-679ff17dba2a?crop=entropy&cs=tinysrgb&fit=max&w=600&q=80" alt="Funny Tee">
+        <h3>Memes Tee</h3>
+        <p>$19.99 – Wear your LOL energy loud and proud.</p>
+        <a class="button" href="#">Add to Cart</a>
+    </div>
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1562158074-0c245755e1d2?crop=entropy&cs=tinysrgb&fit=max&w=600&q=80" alt="Trendy Jacket">
+        <h3>Trendy Jacket</h3>
+        <p>$49.99 – For when the weather is meh, but style is strong.</p>
+        <a class="button" href="#">Add to Cart</a>
+    </div>
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?crop=entropy&cs=tinysrgb&fit=max&w=600&q=80" alt="Cool Socks">
+        <h3>Crazy Socks Pack</h3>
+        <p>$12.99 – Your feet will finally get some attention.</p>
+        <a class="button" href="#">Add to Cart</a>
+    </div>
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1593032465174-82703d1f5f21?crop=entropy&cs=tinysrgb&fit=max&w=600&q=80" alt="Shiny Hat">
+        <h3>Shiny Cap</h3>
+        <p>$14.99 – Look like you own the internet.</p>
+        <a class="button" href="#">Add to Cart</a>
+    </div>
+</section>
+
+<h2 class="section-title" id="about">About LOL Store</h2>
+<section class="about">
+    <p>Shukri Ahmed's LOL Store is your one-stop shop for clothes that are fun, quirky, and slightly ridiculous. We believe fashion shouldn’t be boring, and every piece we sell has a story – or at least a good meme attached. From hoodies that scream 'I have humor' to socks that make your feet happy, we bring the LOL vibes straight to your wardrobe.</p>
+</section>
+
+<h2 class="section-title" id="contact">Contact Us</h2>
+<section class="contact">
+    <p>Questions? Compliments? Weird fashion ideas? Send them our way:</p>
+    <p>Email: <a href="mailto:lolstore@shukri.com">lolstore@shukri.com</a></p>
+    <p>Phone: +1 (555) 123-4567</p>
+    <p>Address: 123 Meme Lane, Internet City, Webland</p>
+</section>
+
+<footer class="footer">
+    &copy; 2026 Shukri Ahmed's LOL Store. All rights reserved.
+</footer>
+
+</body>
+</html>
